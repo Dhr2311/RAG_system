@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic<3
+pydantic-settings
+sentence-transformers
+faiss-cpu
+transformers
+accelerate
+torch --index-url https://download.pytorch.org/whl/cpu
